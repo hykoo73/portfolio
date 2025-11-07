@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>귀여운 포트폴리오</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">
+                <a href="#">
+                    <img src="https://dummyimage.com/100x50/87CEEB/191970.png&text=Mountain+View" alt="자연 풍경 로고">
+                </a>
+            </h1>
+            <nav class="navigation">
+                <ul>
+                    <li><a href="#about">소개</a></li>
+                    <li><a href="#skills">기술</a></li>
+                    <li><a href="#portfolio">포트폴리오</a></li>
+                    <li><a href="#contact">연락</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <img src="https://dummyimage.com/800x400/ADD8E6/006400.png&text=Peaceful+Landscape" alt="자연 풍경 히어로 이미지" class="hero-image">
+            <div class="hero-content">
+                <h2>안녕하세요!</h2>
+                <p>환영합니다. 구혜연의 포트폴리오를 구경해보세요!</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2>나의 프로젝트</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <img src="https://dummyimage.com/300x200/AFEEEE/20B2AA.png&text=River+Flows" alt="프로젝트 1">
+                    <h3>프로젝트 제목 1</h3>
+                    <p>이것은 첫 번째 프로젝트에 대한 간략한 설명입니다. 사용된 기술과 성과를 강조합니다.</p>
+                    <a href="#" class="btn">더 보기</a>
+                </div>
+                <div class="project-card">
+                    <img src="https://dummyimage.com/300x200/C1FFC1/008000.png&text=Green+Forest" alt="프로젝트 2">
+                    <h3>프로젝트 제목 2</h3>
+                    <p>이것은 두 번째 프로젝트에 대한 간략한 설명입니다. 사용된 기술과 성과를 강조합니다.</p>
+                    <a href="#" class="btn">더 보기</a>
+                </div>
+                <div class="project-card">
+                    <img src="https://dummyimage.com/300x200/F0E68C/B8860B.png&text=Open+Field" alt="프로젝트 3">
+                    <h3>프로젝트 제목 3</h3>
+                    <p>이것은 세 번째 프로젝트에 대한 간략한 설명입니다. 사용된 기술과 성과를 강조합니다.</p>
+                    <a href="#" class="btn">더 보기</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>연락하기</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">이름:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">이메일:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">메시지:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">보내기</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
